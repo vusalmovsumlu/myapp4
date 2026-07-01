@@ -1,0 +1,41 @@
+.car-item {
+  border: 2px solid red;
+  padding: 15px;
+  margin: 10px 0;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  cursor: pointer;
+  list-style: none;
+}
+
+.car-img {
+  width: 120px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid black;
+}
+
+.car-info {
+  flex-grow: 1;
+}
+
+.car-info h3 {
+  margin: 0 0 5px 0;
+}
+
+.car-info p {
+  margin: 0 0 5px 0;
+  color: #555;
+}
+
+.car-info .price {
+  margin: 0;
+  font-weight: bold;
+}
+
+.remove-btn {
+  padding: 5px 10px;
+  cursor: pointer;
+}
