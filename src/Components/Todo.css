@@ -1,0 +1,79 @@
+.todo-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 4px solid black;
+  font-family: sans-serif;
+}
+
+.todo-header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  flex-grow: 1;
+  padding: 10px;
+  border: 2px solid black;
+  font-size: 16px;
+}
+
+.add-btn {
+  background-color: white;
+  color: green;
+  border: 3px solid green;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.todo-item {
+  border: 3px solid #cbd5e1; /* Bənövşəyi/boz çərçivə */
+  border-radius: 20px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.todo-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.check-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: green;
+  cursor: pointer;
+}
+
+.todo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: green;
+}
+
+.todo-text.completed {
+  text-decoration: line-through;
+  color: #a0aec0;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: red;
+  cursor: pointer;
+}
